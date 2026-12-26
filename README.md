@@ -14,9 +14,6 @@ Open `anatomy-atlas.html` in a current browser with WebGL. No install, server or
 ## Built with
 three.js 0.147.0 and OrbitControls, both included in the HTML file. Model data is stored in the file as gzip-compressed, Base64 text.
 
-## Limitations
-For study only, not for clinical use. The models are simplified and adapted, including a patched gap in the front of the stomach.
-
 ## Licence
 The code and the anatomical models have different licences. See [LICENSE] file.
 
